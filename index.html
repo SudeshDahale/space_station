@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceVerse | HTML5 Semantic Demo</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top, #0f2027, #000000);
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a2a6c, #0f2027);
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 40px;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: #00eaff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 30px;
+            padding: 50px;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 0 25px rgba(0, 234, 255, 0.2);
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #00eaff;
+            margin-bottom: 15px;
+        }
+
+        article {
+            margin-bottom: 20px;
+        }
+
+        article h3 {
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+
+        mark {
+            background: #00eaff;
+            color: #000;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        figure {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        figure img {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(0,234,255,0.3);
+        }
+
+        figcaption {
+            margin-top: 10px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        aside {
+            background: linear-gradient(180deg, #1b2735, #090a0f);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: inset 0 0 30px rgba(0,234,255,0.2);
+        }
+
+        aside h2 {
+            font-family: 'Orbitron', sans-serif;
+            color: #ff6ec7;
+            margin-bottom: 15px;
+        }
+
+        details {
+            margin-top: 15px;
+            background: rgba(255,255,255,0.05);
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: #00eaff;
+        }
+
+        audio, video {
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #000000;
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        footer p {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        time {
+            color: #00eaff;
+            font-weight: 500;
+        }
+
+        @media(max-width: 900px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌌 SpaceVerse</h1>
+    <p>Exploring HTML5 Semantic Elements in a Futuristic Universe</p>
+
+    <nav>
+        <a href="#explore">Explore</a>
+        <a href="#media">Media</a>
+        <a href="#missions">Missions</a>
+    </nav>
+</header>
+
+<main>
+    <!-- MAIN CONTENT -->
+    <div>
+        <section id="explore">
+            <h2>🚀 Space Exploration</h2>
+
+            <article>
+                <h3>Journey Beyond Earth</h3>
+                <p>
+                    Humanity entered the space age on <time datetime="1969-07-20">20 July 1969</time>. Today, we explore galaxies using <mark>advanced AI and robotics</mark>.
+                </p>
+            </article>
+
+            <figure>
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa" alt="Galaxy">
+                <figcaption>A distant galaxy glowing in deep space</figcaption>
+            </figure>
+        </section>
+
+        <section id="media">
+            <h2>🎧 Space Media</h2>
+
+            <article>
+                <h3>Cosmic Sounds</h3>
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                </audio>
+            </article>
+
+            <article>
+                <h3>Journey Through the Stars</h3>
+                <video controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                </video>
+            </article>
+        </section>
+
+        <section id="missions">
+            <h2>🛰️ Space Missions</h2>
+            <details>
+                <summary>View Mission Details</summary>
+                <p>
+                    Future missions focus on Mars colonization, asteroid mining, and deep space telescopes powered by quantum computing.
+                </p>
+            </details>
+        </section>
+    </div>
+
+    <!-- ASIDE CONTENT -->
+    <aside>
+        <h2>🌠 Did You Know?</h2>
+        <p>
+            A day on Venus is longer than its year. Space-time behaves differently near black holes.
+        </p>
+
+        <details>
+            <summary>More Space Facts</summary>
+            <p>The observable universe is over 93 billion light-years wide.</p>
+        </details>
+    </aside>
+</main>
+
+<footer>
+    <p>© 2026 SpaceVerse | Designed using HTML5 Semantic Elements</p>
+</footer>
+
+</body>
+</html>
